@@ -23,3 +23,6 @@ This repository contains a production-oriented Laravel architecture blueprint fo
 ## Next steps
 - Run `composer create-project laravel/laravel .` and merge these files into the generated app skeleton.
 - Bind concrete binaries in engine wrappers and configure queue/storage drivers.
+
+## AI prompt templates
+- `prompts/codexneo_sales_agent_ollama.txt`: Ready-to-use system prompt for generating CodexNeo B2B lead JSON with a `{{NUM_LEADS}}` placeholder.
